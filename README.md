@@ -1,5 +1,7 @@
 # KapiPasta - PHP
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – PHP na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-php/)
+
 Kurs PHP z kapibarą Kapi: od pierwszego `echo` do skryptów, które łączą się z bazą danych. Kod uruchamia się w przeglądarce – bez instalowania XAMPP-a. Wynik widać tak, jak na prawdziwej stronie (z podglądem źródła HTML).
 
 Materiał obejmuje **podstawy i rozszerzenie do egzaminu zawodowego INF.03** (programowanie aplikacji internetowych po stronie serwera):
