@@ -1,10 +1,12 @@
 /* Uruchamianie Pythona z mysql.connector w Node (sprawdzanie zadań): python3 + most do KapiSQL przez potoki 3/4 */
 'use strict';
-const cp = require('child_process');
+const cp = require('child_process'), fs = require('fs'), path = require('path');
 const K = require('./ksql-node.js');
-require('../js/py/kpy.js');
+require([path.join(__dirname, '..', 'js', 'py', 'kpy.js'), path.join(__dirname, '..', 'py', 'kpy.js')].find(p => fs.existsSync(p)) || '../js/py/kpy.js');
+const PYTHON = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
 const WRAP = String.raw`
 import sys, os, io, types, traceback, json
+for _s in (sys.stdout, sys.stderr): _s.reconfigure(newline='\n')  # Windows: bez \r\n
 _rq = os.fdopen(3, 'w'); _rs = os.fdopen(4, 'r')
 def _kapisql_bridge(s):
     _rq.write(s.replace('\n', ' ') + '\n'); _rq.flush()
@@ -35,11 +37,13 @@ function runPython(code, srv, o = {}) {
   return new Promise(resolve => {
     const handle = KPY.bridge(srv);
     const pre = `SHIM = ${JSON.stringify(KPY.SHIM)}\nINPUT = ${JSON.stringify(o.stdin || '')}\n`;
-    const p = cp.spawn(process.env.PYTHON || 'python3', ['-I', '-c', pre + WRAP], { stdio: ['pipe', 'pipe', 'pipe', 'pipe', 'pipe'], env: { PYTHONIOENCODING: 'utf-8', PATH: process.env.PATH } });
+    const p = cp.spawn(PYTHON, ['-I', '-X', 'utf8', '-c', pre + WRAP], { stdio: ['pipe', 'pipe', 'pipe', 'pipe', 'pipe'], env: { PYTHONIOENCODING: 'utf-8', PATH: process.env.PATH } });
     let out = '', err = '', buf = '';
     p.stdout.on('data', d => { out += d; }); p.stderr.on('data', d => { err += d; });
     p.stdio[3].on('data', d => { buf += d; let i; while ((i = buf.indexOf('\n')) >= 0) { const line = buf.slice(0, i); buf = buf.slice(i + 1); p.stdio[4].write(handle(line) + '\n'); } });
     const timer = setTimeout(() => p.kill('SIGKILL'), o.timeout || 10000);
+    p.on('error', e => { clearTimeout(timer); resolve({ out, err: `Nie można uruchomić Pythona (${PYTHON}): ${e.message}. Ustaw zmienną PYTHON.`, code: -1 }); });
+    p.stdin.on('error', () => { }); p.stdio[4].on('error', () => { });
     p.on('close', code => { clearTimeout(timer); resolve({ out, err, code }); });
     p.stdin.end(code);
   });

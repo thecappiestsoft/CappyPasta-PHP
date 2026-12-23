@@ -86,6 +86,8 @@ Build uruchamia każdy przykład, fragment teorii i wzorcowe rozwiązanie na Kap
 - `js/dbui.js` – widoki lekcji, zadań i placu zabaw
 - `content/` – treść kursu, `tools/` – build i bundle
 
+Silniki SQL i PHP (`js/sql/`, `js/php/`, `js/py/`) oraz `tools/ksql-node.js` i `tools/pyrun.js` pochodzą ze wspólnego modułu **KapiSQL**; wersję i skróty plików zapisuje `kapisql.json`. Poprawki wprowadzaj w KapiSQL, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze KapiSQL).
+
 ## Licencja
 
 MIT – zobacz plik [LICENSE](LICENSE).
