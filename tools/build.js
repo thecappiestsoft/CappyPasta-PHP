@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-/* ===== KapiPasta - Bazy Danych: budowanie kursu =====
+/* ===== CappyPasta - Bazy Danych: budowanie kursu =====
    1) wczytuje content/_common.js i content/NN_*.js (vm),
    2) tworzy wersje PL i EN (teksty T(), «pl|en», słownik DICT, fragmenty ⟦…⟧ i luki __{…}__),
-   3) uruchamia wszystko w tych samych silnikach co aplikacja (KapiSQL, KapiPHP, Python + mysql.connector):
+   3) uruchamia wszystko w tych samych silnikach co aplikacja (CappySQL, CappyPHP, Python + mysql.connector):
       przykłady działają, odpowiedzi „Co zwróci?” są liczone z uruchomienia, rozwiązania dają wzorcowy wynik,
       kod startowy i wersje z błędem – nie,
    4) zapisuje js/data/course.js (odpowiedzi jako skróty i zaplombowane teksty – js/seal.js).

@@ -1,4 +1,4 @@
-// Wspólne pomocniki treści kursu KapiPasta - Bazy Danych (ładowane przez tools/build.js w kontekście vm).
+// Wspólne pomocniki treści kursu CappyPasta - Bazy Danych (ładowane przez tools/build.js w kontekście vm).
 // Teksty: T('po polsku', 'in English'). W kodzie: «pl|en»; identyfikatory po polsku tłumaczy DICT (wersja EN).
 // Kod ucznia w zadaniach „napisz”: fragment ⟦…⟧ (w kodzie startowym zastępuje go komentarz TODO);
 // bez ⟦…⟧ cały kod jest rozwiązaniem, a uczeń zaczyna od pustego edytora (albo od o.start).

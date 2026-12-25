@@ -1,6 +1,6 @@
-# KapiPasta - PHP
+# CappyPasta - PHP
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – PHP na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-php/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – PHP na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-php/)
 
 Kurs PHP z kapibarą Kapi: od pierwszego `echo` do skryptów, które łączą się z bazą danych. Kod uruchamia się w przeglądarce – bez instalowania XAMPP-a. Wynik widać tak, jak na prawdziwej stronie (z podglądem źródła HTML).
 
@@ -36,14 +36,14 @@ Materiał obejmuje **podstawy i rozszerzenie do egzaminu zawodowego INF.03** (pr
   - pisanie skryptów.
 
   Rozwiązanie jest sprawdzane przez uruchomienie i porównanie widocznego tekstu strony (albo struktury HTML), kolejnych odsłon przy kilku żądaniach, a także sesji, ciasteczek, plików i zawartości bazy.
-- **KapiPHP** – interpreter PHP 8.2 (podzbiór) w JavaScripcie:
+- **CappyPHP** – interpreter PHP 8.2 (podzbiór) w JavaScripcie:
   - typy i ich konwersje, napisy, tablice, funkcje, klasy (z interfejsami, klasami abstrakcyjnymi, traitami), wyjątki, `match`;
   - `$_GET`, `$_POST`, sesje, ciasteczka, przekierowania;
   - wirtualne pliki i `include`;
   - daty (zegar kursu: 15.06.2026, 10:00);
   - `mysqli` (proceduralnie i obiektowo, z zapytaniami przygotowanymi);
   - komunikaty błędów jak w PHP.
-- **KapiSQL** – silnik bazy zgodny z MariaDB 10.4 (XAMPP) z bazami kursu: pogoda, filharmonia, hotel, biblioteka, sklep, wędkarstwo.
+- **CappySQL** – silnik bazy zgodny z MariaDB 10.4 (XAMPP) z bazami kursu: pogoda, filharmonia, hotel, biblioteka, sklep, wędkarstwo.
 - **Plac zabaw** z żywym podglądem: formularze i linki na stronie wynikowej naprawdę wysyłają żądania do skryptu.
 - **Trzy przygody:** Muzyk, Meteorolog, Sędzia. Do tego:
   - postęp i odznaki,
@@ -60,7 +60,7 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
-Jest też wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/kapipasta-php.html`.
+Jest też wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/cappypasta-php.html`.
 
 ## Budowanie treści
 
@@ -72,7 +72,7 @@ node tools/build.js --check    # tylko sprawdza, nic nie zapisuje
 node tools/build.js --only=10  # tylko wybrane działy
 ```
 
-Build uruchamia każdy przykład, fragment teorii i wzorcowe rozwiązanie na KapiPHP. Odpowiedzi do zadań „co pokaże strona” wylicza z prawdziwego wykonania. Zgłasza błędy, gdy:
+Build uruchamia każdy przykład, fragment teorii i wzorcowe rozwiązanie na CappyPHP. Odpowiedzi do zadań „co pokaże strona” wylicza z prawdziwego wykonania. Zgłasza błędy, gdy:
 - coś nie działa,
 - błędna opcja jest równa poprawnej,
 - wersja „z błędem” daje ten sam wynik co poprawna,
@@ -80,13 +80,13 @@ Build uruchamia każdy przykład, fragment teorii i wzorcowe rozwiązanie na Kap
 
 ## Struktura
 
-- `js/php/` – KapiPHP
-- `js/sql/` – KapiSQL (baza dla `mysqli`)
+- `js/php/` – CappyPHP
+- `js/sql/` – CappySQL (baza dla `mysqli`)
 - `js/dbcheck.js` – sprawdzanie rozwiązań
 - `js/dbui.js` – widoki lekcji, zadań i placu zabaw
 - `content/` – treść kursu, `tools/` – build i bundle
 
-Silniki SQL i PHP (`js/sql/`, `js/php/`, `js/py/`) oraz `tools/ksql-node.js` i `tools/pyrun.js` pochodzą ze wspólnego modułu **KapiSQL**; wersję i skróty plików zapisuje `kapisql.json`. Poprawki wprowadzaj w KapiSQL, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze KapiSQL).
+Silniki SQL i PHP (`js/sql/`, `js/php/`, `js/py/`) oraz `tools/ksql-node.js` i `tools/pyrun.js` pochodzą ze wspólnego modułu **CappySQL**; wersję i skróty plików zapisuje `cappysql.json`. Poprawki wprowadzaj w CappySQL, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze CappySQL).
 
 ## Licencja
 

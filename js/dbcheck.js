@@ -1,4 +1,4 @@
-/* ===== KapiPasta - Bazy Danych: wspólne uruchamianie i sprawdzanie (aplikacja + tools/build.js) =====
+/* ===== CappyPasta - Bazy Danych: wspólne uruchamianie i sprawdzanie (aplikacja + tools/build.js) =====
    Kod ucznia działa na świeżej kopii bazy zadania. Wynik porównujemy z wynikiem rozwiązania wzorcowego:
    - SQL „rows”: zbiór wierszy (kolejność ważna, gdy wzorzec ma ORDER BY),
    - SQL „state”: stan bazy po wykonaniu (sondy: zawartość tabel, struktura, klucze obce, uprawnienia…),

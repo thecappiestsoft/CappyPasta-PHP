@@ -1,0 +1,23 @@
+{
+  "modul": "CappySQL",
+  "wersja": "1.0.0",
+  "katalog": "js",
+  "czesci": [
+    "sql",
+    "php",
+    "py",
+    "node"
+  ],
+  "pliki": {
+    "sql/parse.js": "bd87496f093bb60df7b1f3b3615cde1970783eee0731653758c3d6e06519f5fa",
+    "sql/values.js": "d57c88730e1c6cd8f43ef8ce12ec51a5dabb4d65746983bb9f8d73c99853e809",
+    "sql/engine.js": "46e7083ec79598f8791dbae2bf823954da5957978066acc1592d9851265e421a",
+    "sql/ddl.js": "7807f59f9c26ddb52fcc102e5692d3e948c0d5ef8164db3cefdb40ee019cefec",
+    "sql/format.js": "8226795716c079627aefb68bd764d50a4ddec0e3fed6053a7d49ab791feeec91",
+    "sql/client.js": "2e6b871a5c8bb404a6dc636c16dadd8c5a04911cb6653e62171e5eae41207b42",
+    "php/php.js": "6b9f3059abbc0c5705a860842300f511ebd1040840999dd0d1be423e39d095d1",
+    "py/kpy.js": "9967aaabf9fbcc1651df8865d6f644bbe4b4d839f034623e6936e8f36e63a279",
+    "node/ksql-node.js": "844de7f4aefc63b46c835b848add23477de2bcda2e7b1dffcfa6d11e0369a4d1",
+    "node/pyrun.js": "2a6abd42c9f3a6da7e69c33e98a6e99854a51f3d06cdcbb6585b6544854b781e"
+  }
+}

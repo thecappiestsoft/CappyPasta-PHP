@@ -1,4 +1,4 @@
-/* ===== Projektant diagramów E/R (KapiER) ===== */
+/* ===== Projektant diagramów E/R (CappyER) ===== */
 .er-svgc { font-family: Inter, Segoe UI, Arial, sans-serif; max-width: 100%; height: auto; }
 .er-svgc .er-lines line, .er-svgc .er-lines path, .er-svgc .er-cl { stroke: #475569; stroke-width: 1.6; fill: none; }
 .er-svgc .er-lines .er-hit { stroke: transparent; stroke-width: 14; cursor: pointer; }

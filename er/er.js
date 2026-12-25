@@ -1,5 +1,5 @@
-/* ===== Projektant diagramów E/R (KapiER) – osobny moduł =====
-   Działa samodzielnie (er/index.html) i wbudowany w KapiPasta - Bazy Danych.
+/* ===== Projektant diagramów E/R (CappyER) – osobny moduł =====
+   Działa samodzielnie (er/index.html) i wbudowany w CappyPasta - Bazy Danych.
    ER.svg(spec, o)    – rysunek diagramu (notacja „kurza stopka” albo Chena), bez interakcji
    ER.mount(el, o)    – interaktywny projektant: encje, atrybuty, klucze, związki z liczebnością, SQL
    spec: { ents: [{ n, x, y, a: [[nazwa, typ, 'pk,ai,nn,uq,fk']] }], rels: [{ a, b, ca: '1'|'0..1', cb: 'N'|'1'|'0..N'|'M', n }] } */
@@ -125,9 +125,9 @@ function toSql(spec) {
     return `CREATE TABLE ${e.n} (\n${L.join(',\n')}\n);`;
   }).join('\n\n') + '\n';
 }
-/* ---------- diagram z poleceń CREATE TABLE (wymaga KapiSQL) ---------- */
+/* ---------- diagram z poleceń CREATE TABLE (wymaga CappySQL) ---------- */
 function fromSql(sql) {
-  const K = G.KSQL; if (!K) throw new Error('KapiSQL');
+  const K = G.KSQL; if (!K) throw new Error('CappySQL');
   const srv = K.createServer(); const s = srv.session(); s.query('CREATE DATABASE er_tmp'); s.query('USE er_tmp');
   const r = s.script(sql); const bad = r.find(x => x.err); if (bad) throw bad.err;
   const d = srv.db('er_tmp'); const ents = [], rels = [];

@@ -1,4 +1,4 @@
-/* ===== KapiPasta - Bazy Danych: wygląd phpMyAdmin (motyw pmahomme) i konsoli mysql ===== */
+/* ===== CappyPasta - Bazy Danych: wygląd phpMyAdmin (motyw pmahomme) i konsoli mysql ===== */
 .ide-pma.light{--bg:#f3f3f3;--panel:#f3f3f3;--editor:#ffffff;--line:#d5d5d5;--text:#1d1d1d;--muted:#5c6670;--accent:#235a81;--accent2:#1a4a6e;--sel:#d8e7f3;--hover:#e5eef6;--card:#ffffff;--bar:#235a81;--bartx:#fff;--title:#ececec;--tool:#e9e9e9;
  --c-kw:#7a00ad;--c-ctl:#7a00ad;--c-ty:#a33a00;--c-str:#0a7d2c;--c-num:#1750eb;--c-com:#7b7b7b;--c-fn:#0b5cad;--c-txt:#111;--gut:#9aa3ad;--con:#ffffff;--c-xt:#0033b3;--c-xa:#174ad4;--c-xp:#0033b3;--c-xb:#0033b3;--c-dec:#9e880d;--c-dt:#0033b3;--c-dv:#871094}
 .ide-pma.dark{--bg:#1b1f24;--panel:#22272e;--editor:#1c2128;--line:#363c45;--text:#e6e9ee;--muted:#98a2ad;--accent:#4f8fc6;--accent2:#7ab3e0;--sel:#24425c;--hover:#2c333b;--card:#22272e;--bar:#1f4766;--bartx:#fff;--title:#22272e;--tool:#22272e;

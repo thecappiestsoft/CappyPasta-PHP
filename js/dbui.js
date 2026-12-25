@@ -1,5 +1,5 @@
-/* ===== KapiPasta - PHP: lekcje, zadania, podgląd strony w przeglądarce, plac zabaw =====
-   Nadpisuje ogólne widoki z js/app.js. Zapytania wykonuje KapiSQL (js/sql), PHP – KapiPHP, Python – Pyodide;
+/* ===== CappyPasta - PHP: lekcje, zadania, podgląd strony w przeglądarce, plac zabaw =====
+   Nadpisuje ogólne widoki z js/app.js. Zapytania wykonuje CappySQL (js/sql), PHP – CappyPHP, Python – Pyodide;
    sprawdzanie zadań: js/dbcheck.js (to samo co w tools/build.js). */
 const DEF_LANG = 'php';
 const DBS_ALL = window.COURSE_DBS || {};
@@ -154,7 +154,7 @@ PY.load = function () {
         py.runPython(`
 import js, types, sys, traceback
 SHIM = ${JSON.stringify(KPY.SHIM)}
-mod = types.ModuleType('mysql.connector'); mod.__dict__['_kapisql_bridge'] = lambda s: js.kapiBridge(s)
+mod = types.ModuleType('mysql.connector'); mod.__dict__['_cappysql_bridge'] = lambda s: js.kapiBridge(s)
 exec(compile(SHIM, 'mysql/connector/__init__.py', 'exec'), mod.__dict__)
 pkg = types.ModuleType('mysql'); pkg.connector = mod; pkg.__path__ = []
 sys.modules['mysql'] = pkg; sys.modules['mysql.connector'] = mod; sys.modules['mysql.connector.errors'] = mod.errors
@@ -480,4 +480,4 @@ document.addEventListener('click', async e => {
 }, true);
 document.addEventListener('change', e => { if (e.target && e.target.id === 'sbdb') { syncEditor(); SBX.db = e.target.value; CUR_DB = SBX.db; SBX.run = null; renderMain(); } });
 /* status silnika na pasku stanu */
-window.ENG = { sql: { label: `KapiSQL · MariaDB ${KSQL.VERSION.split('-')[0]}`, state: 'ready', onState() { return () => {}; } } };
+window.ENG = { sql: { label: `CappySQL · MariaDB ${KSQL.VERSION.split('-')[0]}`, state: 'ready', onState() { return () => {}; } } };
