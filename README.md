@@ -1,6 +1,6 @@
 # CappyPasta - PHP
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – PHP na CappySoft.pl](https://cappysoft.pl/2026/12/11/kapipasta-php/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – PHP na CappySoft.pl](https://cappysoft.pl/2026/12/11/cappypasta-php/)
 
 Kurs PHP z kapibarą Kapi: od pierwszego `echo` do skryptów, które łączą się z bazą danych. Kod uruchamia się w przeglądarce – bez instalowania XAMPP-a. Wynik widać tak, jak na prawdziwej stronie (z podglądem źródła HTML).
 
