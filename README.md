@@ -88,6 +88,12 @@ Build uruchamia każdy przykład, fragment teorii i wzorcowe rozwiązanie na Cap
 
 Silniki SQL i PHP (`js/sql/`, `js/php/`, `js/py/`) oraz `tools/ksql-node.js` i `tools/pyrun.js` pochodzą ze wspólnego modułu **CappySQL**; wersję i skróty plików zapisuje `cappysql.json`. Poprawki wprowadzaj w CappySQL, a tu podmień kopię: `node tools/podmien.js <folder tej aplikacji>` (uruchamiane w folderze CappySQL).
 
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyPasta-PHP/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+
 ## Licencja
 
 MIT – zobacz plik [LICENSE](LICENSE).
