@@ -1,7 +1,7 @@
 {
   "name": "cappypasta-php",
   "productName": "CappyPasta-PHP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "PHP 8.2 w przeglądarce, bez XAMPP-a: formularze, sesje, pliki, obiekty i mysqli. 15 działów i ponad 530 zadań pod INF.03. Za darmo.",
   "main": "main.js",
